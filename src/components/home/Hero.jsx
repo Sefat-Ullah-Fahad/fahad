@@ -10,18 +10,20 @@ import { FaEye, FaFacebook, FaGithub, FaInstagram, FaLinkedin } from 'react-icon
 const WORDS = ['Node.js Developer', 'UI/UX Implementer', 'React.js Developer', 'Next.js Engineer'];
 
 const WORD_COLORS = {
-  'Node.js Developer':   'text-blue-400',
-  'UI/UX Implementer':   'text-purple-400',
-  'React.js Developer':  'text-cyan-400',
-  'Next.js Engineer':    'text-orange-400',
+  'Full Stack Developer':   'text-green-400',
+  'MERN Stack Developer':   'text-purple-400',
+  'Next.js Engineer':       'text-orange-400',
+  'React.js Developer':     'text-cyan-400',
+  'TypeScript Developer':   'text-sky-400',
+  'Problem Solver':         'text-yellow-400',
 };
 
-const SOCIAL_LINKS = [
-  { icon: FaGithub,    url: 'https://github.com/Sefat-Ullah-Fahad',                  name: 'GitHub'    },
-  { icon: FaLinkedin,  url: 'https://www.linkedin.com/in/md-fahad-3a0910396/',       name: 'LinkedIn'  },
-  { icon: FaFacebook,  url: 'https://www.facebook.com/sefat.ullah.fahad',            name: 'Facebook'  },
-  { icon: FaInstagram, url: 'https://www.instagram.com/sifatullahfahad/',            name: 'Instagram' },
-];
+// const SOCIAL_LINKS = [
+//   { icon: FaGithub,    url: 'https://github.com/Sefat-Ullah-Fahad',                  name: 'GitHub'    },
+//   { icon: FaLinkedin,  url: 'https://www.linkedin.com/in/md-fahad-3a0910396/',       name: 'LinkedIn'  },
+//   { icon: FaFacebook,  url: 'https://www.facebook.com/sefat.ullah.fahad',            name: 'Facebook'  },
+//   { icon: FaInstagram, url: 'https://www.instagram.com/sifatullahfahad/',            name: 'Instagram' },
+// ];
 
 export default function Hero() {
   const [wordIndex,   setWordIndex]   = useState(0);
@@ -106,7 +108,7 @@ export default function Hero() {
         {/* LEFT — text */}
         <div className="flex-1 space-y-5 md:space-y-6 text-center lg:text-left flex flex-col items-center lg:items-start">
 
-          <h1 className="text-4xl sm:text-5xl md:text-[4.5rem] lg:text-[5rem] font-extrabold tracking-tight leading-[1.15] md:leading-[1.12] text-white">
+          <h1 className="text-3xl sm:text-4xl md:text-[3.5rem] lg:text-[4rem] font-extrabold tracking-tight leading-[1.15] md:leading-[1.12] text-white">
             Building Digital<br />
             <span className="bg-gradient-to-r from-[#814bff] via-[#e2378f] to-[#f97316] bg-clip-text text-transparent">
               Experiences<br />
@@ -151,8 +153,8 @@ export default function Hero() {
            
           </div>
 
-          {/* Social links */}
-          <div className="flex flex-wrap justify-center lg:justify-start items-center gap-4 pt-4 md:pt-6 text-gray-500">
+          
+          {/* <div className="flex flex-wrap justify-center lg:justify-start items-center gap-4 pt-4 md:pt-6 text-gray-500">
             {SOCIAL_LINKS.map(({ icon: Icon, url, name }) => (
               <Link
                 key={name}
@@ -169,7 +171,8 @@ export default function Hero() {
             <span className="text-xs font-semibold p-2" title="Discord: fahad_5562">
               Discord: fahad_5562
             </span>
-          </div>
+          </div> */}
+
         </div>
 
         {/* RIGHT — profile image + rings */}
